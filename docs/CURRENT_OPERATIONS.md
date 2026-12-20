@@ -1,12 +1,12 @@
 # Current research foundation operations
 
-Observed UTC: 2026-12-20T01:29:17.880535+00:00. Phase 1 remains incomplete.
+Observed UTC: 2026-12-20T07:07:46.579147+00:00. Phase 1 remains incomplete.
 
 | Component | Evidence head | State | Preserved / verified scope |
 |---|---|---|---|
-| Main archives | 0a5cf5c6a156e39eadf7ee64437fe2c61ad1749c | Immutable observation | 2018 remotely verified partitions; 430113441 aggTrades rows |
-| Expansion | f528f1c1bd6a3627767880efd9fba8909e1d5f41 | BLOCKED | 3925 partitions; 3455 validated |
-| Latest live capture | c726a96ae154337b75abe0effba7f0eff934cf62 | RUNNING | 18 segments |
+| Main archives | 37ac598d4f93af7dcbc66b4257d21276c536adc9 | Immutable observation | 2018 remotely verified partitions; 430113441 aggTrades rows |
+| Expansion | 395a3e743a1810f1fa3ec0fb110b95381ea7efd0 | BLOCKED | 3925 partitions; 3455 validated |
+| Latest live capture | e147880e36dd6fd1bc05e809a8120cb3a3c5e8c9 | RUNNING | 19 segments |
 | Original live recovery | 455e0cc4880b42329169d7c569dffbe4adb9fb61 | ALL_CAPTURE_SEGMENTS_REMOTE_VERIFIED_WITH_SAMPLE_RESTORATION | 227 segments |
 
 These are separate scopes. Bounded observations, partial historical coverage and sampled restoration do not certify final acceptance, historical full L2 or continuous live operation. Full counters, dates, errors and workflow URLs are in `reports/operations/current.json`.
