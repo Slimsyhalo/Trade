@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-24T03:44:42.998840+00:00",
+  "observed_at": "2026-12-24T10:58:45.307360+00:00",
   "evidence_commits": {
     "main": "89a639b50778bc952da86c2da4f603bf70dc17ee",
     "expansion": "ae0117c0a86c9d2a86efc34dae9009f4908210e4",
-    "live": "6dec8bea93882186d94f2b11596d6381a5ddfb5c",
+    "live": "bce62b1fea3587a2ecabba2cc15222d187faa813",
     "recovery": "455e0cc4880b42329169d7c569dffbe4adb9fb61"
   },
   "source_commit_sha": "89a639b50778bc952da86c2da4f603bf70dc17ee",
@@ -385,11 +385,11 @@
   "latest_bounded_capture": {
     "schema_version": 1,
     "status": "RUNNING",
-    "run_id": "51485692505",
-    "capture_id": "51485692505-1",
+    "run_id": "51569599082",
+    "capture_id": "51569599082-1",
     "source_commit_sha": "89a639b50778bc952da86c2da4f603bf70dc17ee",
-    "workflow_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51485692505",
-    "started_at": "2026-12-24T01:49:28.452083+00:00",
+    "workflow_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51569599082",
+    "started_at": "2026-12-24T10:53:24.355583+00:00",
     "requested_capture_seconds": 7200,
     "raw_format": "gzip JSONL, original messages plus receive timestamps/diagnostics",
     "capture_scope": "Actual live dates only; outside historical request window stored separately",
@@ -405,19 +405,19 @@
       "Clock calibration absent; receive timestamp is application receipt, not kernel/network latency",
       "No local raw pruning; pending files require immutable-name reconciliation after failure"
     ],
-    "updated_at": "2026-12-24T03:44:09.859002+00:00",
-    "elapsed_seconds": 6881.407,
-    "process_cpu_seconds": 1203.812,
+    "updated_at": "2026-12-24T10:58:31.412709+00:00",
+    "elapsed_seconds": 307.057,
+    "process_cpu_seconds": 40.241,
     "github_rate_events": [],
-    "segments": 23,
+    "segments": 1,
     "segment_states": {
-      "remote_verified": 23
+      "remote_verified": 1
     },
-    "remote_verified_segments": 23,
-    "raw_rows": 6094102,
-    "remote_verified_bytes": 260392213,
-    "earliest_receive_ns": 1798076969991768616,
-    "latest_receive_ns": 1798083572517124987
+    "remote_verified_segments": 1,
+    "raw_rows": 1,
+    "remote_verified_bytes": 211,
+    "earliest_receive_ns": 1798109605858041890,
+    "latest_receive_ns": 1798109605858041890
   },
   "original_capture_recovery": {
     "schema_version": 1,
@@ -575,25 +575,47 @@
   },
   "workflows": [
     {
-      "id": 51502865932,
+      "id": 51570433802,
       "name": "Research foundation operational evidence",
       "status": "in_progress",
       "conclusion": null,
       "head_branch": "main",
       "head_sha": "89a639b50778bc952da86c2da4f603bf70dc17ee",
-      "created_at": "2026-12-24T03:43:32Z",
-      "updated_at": "2026-12-24T03:43:52Z",
-      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51502865932"
+      "created_at": "2026-12-24T10:57:37Z",
+      "updated_at": "2026-12-24T10:57:56Z",
+      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51570433802"
     },
     {
-      "id": 51485692505,
+      "id": 51569599082,
       "name": "Resumable bounded live observations",
       "status": "in_progress",
       "conclusion": null,
       "head_branch": "main",
       "head_sha": "89a639b50778bc952da86c2da4f603bf70dc17ee",
+      "created_at": "2026-12-24T10:52:19Z",
+      "updated_at": "2026-12-24T10:52:34Z",
+      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51569599082"
+    },
+    {
+      "id": 51502865932,
+      "name": "Research foundation operational evidence",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "main",
+      "head_sha": "89a639b50778bc952da86c2da4f603bf70dc17ee",
+      "created_at": "2026-12-24T03:43:32Z",
+      "updated_at": "2026-12-24T03:44:48Z",
+      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51502865932"
+    },
+    {
+      "id": 51485692505,
+      "name": "Resumable bounded live observations",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "main",
+      "head_sha": "89a639b50778bc952da86c2da4f603bf70dc17ee",
       "created_at": "2026-12-24T01:48:18Z",
-      "updated_at": "2026-12-24T01:48:41Z",
+      "updated_at": "2026-12-24T03:52:08Z",
       "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51485692505"
     },
     {
@@ -881,28 +903,6 @@
       "created_at": "2026-12-21T09:44:40Z",
       "updated_at": "2026-12-21T09:45:30Z",
       "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/50772950125"
-    },
-    {
-      "id": 50736685943,
-      "name": "Research foundation acquisition and recovery",
-      "status": "completed",
-      "conclusion": "failure",
-      "head_branch": "main",
-      "head_sha": "5f2552ffc2df862191e3463d5afa41714fdf303d",
-      "created_at": "2026-12-21T05:37:49Z",
-      "updated_at": "2026-12-21T05:46:05Z",
-      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/50736685943"
-    },
-    {
-      "id": 50716144381,
-      "name": "Research foundation operational evidence",
-      "status": "completed",
-      "conclusion": "success",
-      "head_branch": "main",
-      "head_sha": "5f2552ffc2df862191e3463d5afa41714fdf303d",
-      "created_at": "2026-12-21T02:42:46Z",
-      "updated_at": "2026-12-21T02:43:46Z",
-      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/50716144381"
     }
   ],
   "notice": "Inherited receipts are prior full readback evidence, not a fresh audit of every remote object. Independent ledgers remain distinct; records/bytes are not naively summed across overlapping tapes. Scheduled Actions may delay/drop runs and cannot guarantee 24/7 coverage."
