@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "RUNNING",
+  "status": "BOUNDED_CAPTURE_RESTORED",
   "run_id": "51703707536",
   "capture_id": "51703707536-1",
   "source_commit_sha": "2ca405ed63f2ae3746070bc95bebcbb9e8199823",
@@ -12,7 +12,125 @@
   "continuous_operation_certified": false,
   "full_L2_book_certified": false,
   "ledger_branch": "codex/live-observations",
-  "restorations": [],
+  "restorations": [
+    {
+      "route": "public",
+      "sha256": "a0f8579210d98da2692768a00cb20074d7bf5173de5eb86b6e7ffa62673648ba",
+      "bytes": 29091730,
+      "state": "RESTORED_AND_TESTED",
+      "rows": 708648,
+      "first_receive_ns": 1798163031345145876,
+      "last_receive_ns": 1798163631356235521,
+      "kinds": {
+        "connection_start": 1,
+        "event": 708647
+      },
+      "event_types": {
+        "bookTicker": 691365,
+        "depthUpdate": 17282
+      },
+      "symbols": {
+        "SOLUSDT": 55539,
+        "ETHUSDT": 286475,
+        "BTCUSDT": 366633
+      },
+      "streams": {
+        "solusdt@bookTicker": 50011,
+        "ethusdt@bookTicker": 280603,
+        "btcusdt@bookTicker": 360751,
+        "solusdt@depth@100ms": 5528,
+        "btcusdt@depth@100ms": 5882,
+        "ethusdt@depth@100ms": 5872
+      },
+      "diagnostic_examples": [
+        {
+          "receive_timestamp_ns": 1798163031345145876,
+          "kind": "connection_start",
+          "payload": {
+            "route": "public",
+            "continuity": "new_connection_unverified",
+            "previous_sequence_checkpoint": {},
+            "book_valid": false
+          }
+        }
+      ]
+    },
+    {
+      "route": "market",
+      "sha256": "1882349297cea0822e0aca6b80cd7b9a26f0e3209a4c873e65ac1ed0774dc8c7",
+      "bytes": 864584,
+      "state": "RESTORED_AND_TESTED",
+      "rows": 20497,
+      "first_receive_ns": 1798163031344296943,
+      "last_receive_ns": 1798163631844759631,
+      "kinds": {
+        "connection_start": 1,
+        "event": 20496
+      },
+      "event_types": {
+        "aggTrade": 18665,
+        "markPriceUpdate": 1800,
+        "forceOrder": 31
+      },
+      "symbols": {
+        "ETHUSDT": 7065,
+        "BTCUSDT": 12031,
+        "SOLUSDT": 1369,
+        "unknown": 31
+      },
+      "streams": {
+        "ethusdt@aggTrade": 6465,
+        "btcusdt@aggTrade": 11431,
+        "solusdt@aggTrade": 769,
+        "btcusdt@markPrice@1s": 600,
+        "ethusdt@markPrice@1s": 600,
+        "solusdt@markPrice@1s": 600,
+        "btcusdt@forceOrder": 19,
+        "solusdt@forceOrder": 1,
+        "ethusdt@forceOrder": 11
+      },
+      "diagnostic_examples": [
+        {
+          "receive_timestamp_ns": 1798163031344296943,
+          "kind": "connection_start",
+          "payload": {
+            "route": "market",
+            "continuity": "new_connection_unverified",
+            "previous_sequence_checkpoint": {},
+            "book_valid": false
+          }
+        }
+      ]
+    },
+    {
+      "route": "snapshots",
+      "sha256": "f37932500ae5439697aca219eabd6a44df51e6debb04f1ac9b974b1749bc2629",
+      "bytes": 212,
+      "state": "RESTORED_AND_TESTED",
+      "rows": 1,
+      "first_receive_ns": 1798163030881236558,
+      "last_receive_ns": 1798163030881236558,
+      "kinds": {
+        "snapshot_unavailable": 1
+      },
+      "event_types": {},
+      "symbols": {},
+      "streams": {},
+      "diagnostic_examples": [
+        {
+          "receive_timestamp_ns": 1798163030881236558,
+          "kind": "snapshot_unavailable",
+          "payload": {
+            "symbol": "BTCUSDT",
+            "endpoint": "openInterest",
+            "http_status": 451,
+            "reason": "Official REST access blocked; polling stopped",
+            "book_valid": false
+          }
+        }
+      ]
+    }
+  ],
   "limitations": [
     "Hosted job finite; no 24/7 operation or automatic next-run coverage guarantee",
     "New run starts a new connection; downtime cannot be recovered by this collector",
@@ -21,9 +139,9 @@
     "Clock calibration absent; receive timestamp is application receipt, not kernel/network latency",
     "No local raw pruning; pending files require immutable-name reconciliation after failure"
   ],
-  "updated_at": "2026-12-25T03:44:04.086131+00:00",
-  "elapsed_seconds": 7215.094,
-  "process_cpu_seconds": 2920.65,
+  "updated_at": "2026-12-25T03:44:21.700753+00:00",
+  "elapsed_seconds": 7232.709,
+  "process_cpu_seconds": 2930.415,
   "github_rate_events": [],
   "segments": 26,
   "segment_states": {
@@ -33,5 +151,41 @@
   "raw_rows": 8168978,
   "remote_verified_bytes": 340767360,
   "earliest_receive_ns": 1798163030881236558,
-  "latest_receive_ns": 1798170231747441071
+  "latest_receive_ns": 1798170231747441071,
+  "capture_report": {
+    "status": "CAPTURE_FINISHED",
+    "integrity_status": "PASS",
+    "elapsed_seconds": 7213.343,
+    "requested_capture_seconds": 7200,
+    "publication": {
+      "status": "COMPLETE",
+      "published_segments": 26,
+      "pending_segments": 0
+    },
+    "segment_states": {
+      "remote_verified": 26
+    },
+    "retained_bytes": 340767360,
+    "notice": "Includes existing spool; no continuous coverage or valid L2 book claim; no pruning",
+    "error": null
+  },
+  "observed_stream_coverage": {
+    "required_streams": [
+      "btcusdt@aggTrade",
+      "btcusdt@bookTicker",
+      "btcusdt@depth@100ms",
+      "btcusdt@markPrice@1s",
+      "ethusdt@aggTrade",
+      "ethusdt@bookTicker",
+      "ethusdt@depth@100ms",
+      "ethusdt@markPrice@1s",
+      "solusdt@aggTrade",
+      "solusdt@bookTicker",
+      "solusdt@depth@100ms",
+      "solusdt@markPrice@1s"
+    ],
+    "missing_streams": [],
+    "status": "PASS"
+  },
+  "last_success_at": "2026-12-25T03:44:21.700676+00:00"
 }
