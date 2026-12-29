@@ -1,16 +1,16 @@
 {
   "schema_version": 1,
-  "observed_at": "2026-12-28T23:01:20.785753+00:00",
+  "observed_at": "2026-12-29T04:59:40.106720+00:00",
   "evidence_commits": {
-    "main": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
-    "expansion": "f9cf77ea040a04678c6164e9a185b0508e98f2a4",
-    "live": "837455aa2aef10450211efc9d77a28e33540c8c5",
+    "main": "3c65b7cef34348e37ca1b4615f26212c1b89ec85",
+    "expansion": "3217b085274cbdd4312b22fd8ab270adeed67b1f",
+    "live": "34804979db446b7f5a8fe5a9723ea52175523bd7",
     "recovery": "455e0cc4880b42329169d7c569dffbe4adb9fb61"
   },
-  "source_commit_sha": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
+  "source_commit_sha": "3c65b7cef34348e37ca1b4615f26212c1b89ec85",
   "phase_1_accepted": false,
   "main_acquisition": {
-    "source_main_sha": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
+    "source_main_sha": "3c65b7cef34348e37ca1b4615f26212c1b89ec85",
     "manifest_sha256": "af19838e4ac10a3903abbdc1e238fff7694153d912b05469e634f76cedc32424",
     "status": "IMMUTABLE_POINT_IN_TIME_SNAPSHOT",
     "coverage": [
@@ -357,19 +357,19 @@
   },
   "expansion": {
     "status": "BLOCKED",
-    "source_commit_sha": "55e779630394792098fe628f8dde638ab56337b1",
-    "started_at": "2026-12-28T19:00:56.348680+00:00",
+    "source_commit_sha": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
+    "started_at": "2026-12-29T02:57:58.863226+00:00",
     "branch": "codex/c17-archive-expansion",
-    "workflow_url": "https://github.com/Slimsyhalo/Trade/actions/runs/52363655614",
+    "workflow_url": "https://github.com/Slimsyhalo/Trade/actions/runs/52437028142",
     "scope": "authorized two-year selected archives",
     "processed": 0,
     "restorations": [],
     "errors": [],
     "complete_requested_window_certified": false,
     "phase_1_accepted": false,
-    "updated_at": "2026-12-28T19:10:05.047410+00:00",
-    "elapsed_seconds": 548.699,
-    "process_cpu_seconds": 546.895,
+    "updated_at": "2026-12-29T03:05:37.836485+00:00",
+    "elapsed_seconds": 458.973,
+    "process_cpu_seconds": 457.1,
     "github_rate_events": [],
     "github_read_retries": [],
     "remote_verified_partitions": 3925,
@@ -384,7 +384,7 @@
   },
   "latest_bounded_capture": {
     "schema_version": 1,
-    "status": "RUNNING",
+    "status": "BOUNDED_CAPTURE_RESTORED",
     "run_id": "52403415505",
     "capture_id": "52403415505-1",
     "source_commit_sha": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
@@ -396,7 +396,124 @@
     "continuous_operation_certified": false,
     "full_L2_book_certified": false,
     "ledger_branch": "codex/live-observations",
-    "restorations": [],
+    "restorations": [
+      {
+        "route": "public",
+        "sha256": "fa1f6b1a9c0e3c4c32d74478ba3a4817fdc309903fe05f50a9fc4e9b840a1a3f",
+        "bytes": 32000015,
+        "state": "RESTORED_AND_TESTED",
+        "rows": 781306,
+        "first_receive_ns": 1798498587658258378,
+        "last_receive_ns": 1798499160608394894,
+        "kinds": {
+          "connection_start": 1,
+          "event": 781305
+        },
+        "event_types": {
+          "depthUpdate": 16558,
+          "bookTicker": 764747
+        },
+        "symbols": {
+          "BTCUSDT": 377324,
+          "ETHUSDT": 325777,
+          "SOLUSDT": 78204
+        },
+        "streams": {
+          "btcusdt@depth@100ms": 5616,
+          "ethusdt@bookTicker": 320176,
+          "ethusdt@depth@100ms": 5601,
+          "solusdt@bookTicker": 72863,
+          "solusdt@depth@100ms": 5341,
+          "btcusdt@bookTicker": 371708
+        },
+        "diagnostic_examples": [
+          {
+            "receive_timestamp_ns": 1798498587658258378,
+            "kind": "connection_start",
+            "payload": {
+              "route": "public",
+              "continuity": "new_connection_unverified",
+              "previous_sequence_checkpoint": {},
+              "book_valid": false
+            }
+          }
+        ]
+      },
+      {
+        "route": "market",
+        "sha256": "d92a35269784c4653a3a48aa1815be4bcd773d6289147aa0b7baac9e7914a588",
+        "bytes": 1082543,
+        "state": "RESTORED_AND_TESTED",
+        "rows": 26379,
+        "first_receive_ns": 1798498587677716645,
+        "last_receive_ns": 1798499188073922211,
+        "kinds": {
+          "connection_start": 1,
+          "event": 26378
+        },
+        "event_types": {
+          "aggTrade": 24573,
+          "markPriceUpdate": 1800,
+          "forceOrder": 5
+        },
+        "symbols": {
+          "ETHUSDT": 9201,
+          "BTCUSDT": 15525,
+          "SOLUSDT": 1647,
+          "unknown": 5
+        },
+        "streams": {
+          "ethusdt@aggTrade": 8601,
+          "btcusdt@markPrice@1s": 600,
+          "ethusdt@markPrice@1s": 600,
+          "solusdt@markPrice@1s": 600,
+          "solusdt@aggTrade": 1047,
+          "btcusdt@aggTrade": 14925,
+          "btcusdt@forceOrder": 2,
+          "ethusdt@forceOrder": 3
+        },
+        "diagnostic_examples": [
+          {
+            "receive_timestamp_ns": 1798498587677716645,
+            "kind": "connection_start",
+            "payload": {
+              "route": "market",
+              "continuity": "new_connection_unverified",
+              "previous_sequence_checkpoint": {},
+              "book_valid": false
+            }
+          }
+        ]
+      },
+      {
+        "route": "snapshots",
+        "sha256": "306e0e55c7aaa863a819b11510f14df42016d1bd2906cbf20d7b13c10ab95ff7",
+        "bytes": 211,
+        "state": "RESTORED_AND_TESTED",
+        "rows": 1,
+        "first_receive_ns": 1798498587412531813,
+        "last_receive_ns": 1798498587412531813,
+        "kinds": {
+          "snapshot_unavailable": 1
+        },
+        "event_types": {},
+        "symbols": {},
+        "streams": {},
+        "diagnostic_examples": [
+          {
+            "receive_timestamp_ns": 1798498587412531813,
+            "kind": "snapshot_unavailable",
+            "payload": {
+              "symbol": "BTCUSDT",
+              "endpoint": "openInterest",
+              "http_status": 451,
+              "reason": "Official REST access blocked; polling stopped",
+              "book_valid": false
+            }
+          }
+        ]
+      }
+    ],
     "limitations": [
       "Hosted job finite; no 24/7 operation or automatic next-run coverage guarantee",
       "New run starts a new connection; downtime cannot be recovered by this collector",
@@ -405,19 +522,55 @@
       "Clock calibration absent; receive timestamp is application receipt, not kernel/network latency",
       "No local raw pruning; pending files require immutable-name reconciliation after failure"
     ],
-    "updated_at": "2026-12-28T23:00:31.543981+00:00",
-    "elapsed_seconds": 245.76,
-    "process_cpu_seconds": 31.841,
+    "updated_at": "2026-12-29T00:59:01.739460+00:00",
+    "elapsed_seconds": 7355.955,
+    "process_cpu_seconds": 1647.508,
     "github_rate_events": [],
-    "segments": 1,
+    "segments": 26,
     "segment_states": {
-      "remote_verified": 1
+      "remote_verified": 26
     },
-    "remote_verified_segments": 1,
-    "raw_rows": 1,
-    "remote_verified_bytes": 211,
+    "remote_verified_segments": 26,
+    "raw_rows": 9106519,
+    "remote_verified_bytes": 376382048,
     "earliest_receive_ns": 1798498587412531813,
-    "latest_receive_ns": 1798498587412531813
+    "latest_receive_ns": 1798505788352852891,
+    "capture_report": {
+      "status": "CAPTURE_FINISHED",
+      "integrity_status": "PASS",
+      "elapsed_seconds": 7339.234,
+      "requested_capture_seconds": 7200,
+      "publication": {
+        "status": "COMPLETE",
+        "published_segments": 26,
+        "pending_segments": 0
+      },
+      "segment_states": {
+        "remote_verified": 26
+      },
+      "retained_bytes": 376382048,
+      "notice": "Includes existing spool; no continuous coverage or valid L2 book claim; no pruning",
+      "error": null
+    },
+    "observed_stream_coverage": {
+      "required_streams": [
+        "btcusdt@aggTrade",
+        "btcusdt@bookTicker",
+        "btcusdt@depth@100ms",
+        "btcusdt@markPrice@1s",
+        "ethusdt@aggTrade",
+        "ethusdt@bookTicker",
+        "ethusdt@depth@100ms",
+        "ethusdt@markPrice@1s",
+        "solusdt@aggTrade",
+        "solusdt@bookTicker",
+        "solusdt@depth@100ms",
+        "solusdt@markPrice@1s"
+      ],
+      "missing_streams": [],
+      "status": "PASS"
+    },
+    "last_success_at": "2026-12-29T00:59:01.739364+00:00"
   },
   "original_capture_recovery": {
     "schema_version": 1,
@@ -575,25 +728,47 @@
   },
   "workflows": [
     {
-      "id": 52404199131,
+      "id": 52452793194,
       "name": "Research foundation operational evidence",
       "status": "in_progress",
       "conclusion": null,
       "head_branch": "main",
+      "head_sha": "3c65b7cef34348e37ca1b4615f26212c1b89ec85",
+      "created_at": "2026-12-29T04:58:31Z",
+      "updated_at": "2026-12-29T04:58:50Z",
+      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/52452793194"
+    },
+    {
+      "id": 52437028142,
+      "name": "Research foundation acquisition and recovery",
+      "status": "completed",
+      "conclusion": "failure",
+      "head_branch": "main",
+      "head_sha": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
+      "created_at": "2026-12-29T02:56:50Z",
+      "updated_at": "2026-12-29T03:05:43Z",
+      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/52437028142"
+    },
+    {
+      "id": 52404199131,
+      "name": "Research foundation operational evidence",
+      "status": "completed",
+      "conclusion": "success",
+      "head_branch": "main",
       "head_sha": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
       "created_at": "2026-12-28T23:00:33Z",
-      "updated_at": "2026-12-28T23:00:39Z",
+      "updated_at": "2026-12-28T23:01:25Z",
       "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/52404199131"
     },
     {
       "id": 52403415505,
       "name": "Resumable bounded live observations",
-      "status": "in_progress",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "head_branch": "main",
       "head_sha": "3ac4b5b9c5ec2e85789c544032d8ddef599fc71b",
       "created_at": "2026-12-28T22:55:21Z",
-      "updated_at": "2026-12-28T22:55:37Z",
+      "updated_at": "2026-12-29T00:59:09Z",
       "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/52403415505"
     },
     {
@@ -881,28 +1056,6 @@
       "created_at": "2026-12-26T10:32:45Z",
       "updated_at": "2026-12-26T12:34:22Z",
       "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51935206102"
-    },
-    {
-      "id": 51905356714,
-      "name": "Research foundation acquisition and recovery",
-      "status": "completed",
-      "conclusion": "failure",
-      "head_branch": "main",
-      "head_sha": "c28968e7483f838a56360ef531b86feb707e6dfd",
-      "created_at": "2026-12-26T05:51:03Z",
-      "updated_at": "2026-12-26T05:57:05Z",
-      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51905356714"
-    },
-    {
-      "id": 51890037284,
-      "name": "Research foundation operational evidence",
-      "status": "completed",
-      "conclusion": "success",
-      "head_branch": "main",
-      "head_sha": "c28968e7483f838a56360ef531b86feb707e6dfd",
-      "created_at": "2026-12-26T03:24:24Z",
-      "updated_at": "2026-12-26T03:25:43Z",
-      "html_url": "https://github.com/Slimsyhalo/Trade/actions/runs/51890037284"
     }
   ],
   "notice": "Inherited receipts are prior full readback evidence, not a fresh audit of every remote object. Independent ledgers remain distinct; records/bytes are not naively summed across overlapping tapes. Scheduled Actions may delay/drop runs and cannot guarantee 24/7 coverage."
