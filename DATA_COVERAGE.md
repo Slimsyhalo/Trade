@@ -1,6 +1,6 @@
 # Current data coverage
 
-Generated: 2027-01-02T15:19:26.643824+00:00
+Generated: 2027-01-02T15:19:29.903541+00:00
 
 QA days count observed passing dates. Remote days require matching RAW and Parquet readback receipts. Monthly funding coverage counts observed dates, not one day per archive.
 
